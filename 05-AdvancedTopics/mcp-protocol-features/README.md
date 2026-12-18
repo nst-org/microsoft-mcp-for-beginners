@@ -11,12 +11,12 @@ This guide explores advanced MCP protocol features that go beyond basic tool and
 
 ## Features Covered
 
-1. **Progress Notifications** - Report progress for long-running operations
-2. **Request Cancellation** - Allow clients to cancel in-flight requests
-3. **Resource Templates** - Dynamic resource URIs with parameters
-4. **Application Lifecycle** - Server process startup and shutdown
-5. **Logging Control (Legacy)** - Deprecated MCP logging configuration
-6. **Error Handling Patterns** - Consistent error responses
+1. [**Progress Notifications**](#1-progress-notifications) - Report progress for long-running operations
+2. [**Request Cancellation**](#2-request-cancellation) - Allow clients to cancel in-flight requests
+3. [**Resource Templates**](#3-resource-templates) - Dynamic resource URIs with parameters
+4. [**Application Lifecycle**](#4-application-lifecycle) - Server process startup and shutdown
+5. [**Logging Control (Legacy)**](#5-logging-control-legacy) - Deprecated MCP logging configuration
+6. [**Error Handling Patterns**](#6-error-handling-patterns) - Consistent error responses
 
 ---
 
