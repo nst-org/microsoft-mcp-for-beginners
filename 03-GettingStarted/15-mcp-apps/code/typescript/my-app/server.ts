@@ -219,7 +219,6 @@ export function createServer(): McpServer {
                     const elResult = document.getElementById("result");
 
                     window.addEventListener("message", (event) => {
-                      debugger;
                       const { method } = event.data || {};
                       if (method === "ping") {
                         elResult.textContent = "Received ping from host!";
