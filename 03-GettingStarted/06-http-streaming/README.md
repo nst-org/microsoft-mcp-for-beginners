@@ -75,14 +75,14 @@ Here's a simple example of how streaming can be implemented:
 ```python
 from fastapi import FastAPI
 from fastapi.responses import StreamingResponse
-import time
+import asyncio
 
 app = FastAPI()
 
 async def event_stream():
     for i in range(1, 6):
         yield f"data: Message {i}\n\n"
-        time.sleep(1)
+        await asyncio.sleep(1)
 
 @app.get("/stream")
 def stream():
