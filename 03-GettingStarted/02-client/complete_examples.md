@@ -143,7 +143,7 @@ After exploring these client examples:
 
 1. **Modify the clients** to add new features or operations
 2. **Create your own server** and test it with these clients
-3. **Experiment with different transports** (SSE vs. Stdio)
+3. **Experiment with different transports** (Streamable HTTP vs. Stdio)
 4. **Build a more complex application** that integrates MCP functionality
 
 ## Troubleshooting
