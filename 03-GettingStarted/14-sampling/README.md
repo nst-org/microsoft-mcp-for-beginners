@@ -93,7 +93,7 @@ There are a few things here worth calling out:
 
 ### Sampling response
 
-This response is what the MCP Client ends up sending back to the the MCP Server and is the result of the client calling the LLM, wait for that response and then construct this message. Here's what it can look like in JSON-RPC:
+This response is what the MCP Client ends up sending back to  the MCP Server and is the result of the client calling the LLM, wait for that response and then construct this message. Here's what it can look like in JSON-RPC:
 
 ```json
 {
