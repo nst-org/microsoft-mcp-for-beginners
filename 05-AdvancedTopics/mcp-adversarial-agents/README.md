@@ -196,7 +196,7 @@ npx ts-node shared-tools-server.ts
 
 </details>
 
----
+**Before running:** The search URL and `YOUR_API_KEY` in both examples are placeholders. Replace them with your search provider’s endpoint and API key.
 
 ### Step 2 — Agent System Prompts
 
