@@ -561,6 +561,32 @@ if __name__ == "__main__":
     mcp.run()
 ```
 
+**Try it out:** If you run `server.py` directly, it prints its startup messages and then waits for a client, so it can look stuck. To see it working, save the code above as `server.py`, save the code below as `try_server.py` in the same folder, and run `python try_server.py`:
+
+```python
+import asyncio
+from pathlib import Path
+from fastmcp import Client
+
+async def main():
+    # The client starts server.py for you and talks to it over stdio
+    async with Client(Path("server.py")) as client:
+        tools = await client.list_tools()
+        print([tool.name for tool in tools])
+
+        result = await client.call_tool("get_weather", {"location": "Seattle"})
+        print(result.data)
+
+asyncio.run(main())
+```
+
+After the server's startup messages, you should see:
+
+```text
+['get_weather', 'forecast']
+{'temperature': 72.5, 'conditions': 'Sunny', 'location': 'Seattle'}
+```
+
 ### JavaScript Example: Creating an MCP Server
 
 This example shows MCP server creation in JavaScript and how to register two weather-related tools.
